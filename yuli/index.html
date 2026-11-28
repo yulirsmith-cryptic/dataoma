@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Yuli Smith, LM, CPM, IBCLC | Portfolio</title>
+<meta name="description" content="Yuli Smith: licensed midwife, AI builder, and perinatal policy strategist. Selected work in AI workflows, data, legislation, grants, and web builds." />
+<meta name="theme-color" content="#0B1B2B" />
+<link rel="icon" type="image/x-icon" href="../favicon.ico" />
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink: #0B1B2B; --ink-soft: #12283d; --paper: #F7F4EF; --paper-dim: #ECE7DD;
+    --signal: #19C2B8; --signal-deep: #0E8F88; --slate: #5C6B78; --slate-light: #93A1AC;
+    --line: rgba(11,27,43,0.12); --line-dark: rgba(247,244,239,0.14);
+    --display: 'Space Grotesk', sans-serif; --body: 'Inter', sans-serif; --mono: 'JetBrains Mono', monospace;
+    --maxw: 1120px;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 32px; }
+  .eyebrow { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--signal-deep); }
+
+  header.nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(10px); background: rgba(247,244,239,0.82); border-bottom: 1px solid var(--line); }
+  .nav-inner { max-width: var(--maxw); margin: 0 auto; padding: 16px 32px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+  .brand { font-family: var(--display); font-weight: 600; font-size: 1.1rem; letter-spacing: -0.01em; }
+  .brand small { font-family: var(--mono); font-weight: 400; font-size: 0.7rem; color: var(--slate); margin-left: 8px; letter-spacing: 0.08em; }
+  .nav-links { display: flex; gap: 26px; align-items: center; }
+  .nav-links a { font-size: 0.9rem; color: var(--slate); font-weight: 500; }
+  .nav-links a:hover { color: var(--ink); }
+  .pill { font-weight: 600; font-size: 0.88rem; background: var(--ink); color: var(--paper) !important; padding: 9px 18px; border-radius: 999px; }
+
+  .hero { padding: 110px 0 90px; }
+  .hero h1 { font-family: var(--display); font-weight: 600; font-size: clamp(2.4rem, 5.6vw, 4.4rem); line-height: 1.04; letter-spacing: -0.03em; max-width: 18ch; margin-top: 22px; }
+  .hero h1 .grad { background: linear-gradient(100deg, var(--signal-deep), var(--signal)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .lede { font-size: clamp(1.05rem, 1.6vw, 1.22rem); color: var(--slate); max-width: 58ch; margin-top: 26px; }
+  .actions { display: flex; gap: 14px; margin-top: 36px; flex-wrap: wrap; }
+  .btn { font-weight: 600; font-size: 0.98rem; padding: 14px 26px; border-radius: 999px; display: inline-flex; gap: 10px; align-items: center; transition: transform .2s ease, box-shadow .2s ease; }
+  .btn-dark { background: var(--ink); color: var(--paper); }
+  .btn-dark:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(11,27,43,0.18); }
+  .btn-line { border: 1px solid var(--line); }
+  .btn-line:hover { border-color: var(--ink); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin-top: 64px; padding-top: 32px; border-top: 1px solid var(--line); }
+  .stat .num { font-family: var(--mono); font-size: 1.7rem; font-weight: 500; letter-spacing: -0.02em; }
+  .stat .lbl { font-size: 0.85rem; color: var(--slate); margin-top: 4px; }
+
+  section { padding: 96px 0; }
+  .head { max-width: 62ch; margin-bottom: 48px; }
+  .head h2 { font-family: var(--display); font-weight: 600; font-size: clamp(1.8rem, 3.4vw, 2.6rem); letter-spacing: -0.025em; line-height: 1.1; margin-top: 14px; }
+  .head p { color: var(--slate); font-size: 1.04rem; margin-top: 16px; }
+
+  .cases { display: grid; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .case { background: var(--paper); padding: 40px 38px; display: grid; grid-template-columns: 220px 1fr; gap: 36px; }
+  .case:hover { background: #fff; }
+  .case .metric { font-family: var(--mono); font-size: 1.45rem; font-weight: 500; letter-spacing: -0.02em; }
+  .case .tag { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--signal-deep); margin-bottom: 10px; display: block; }
+  .case h3 { font-family: var(--display); font-weight: 600; font-size: 1.28rem; letter-spacing: -0.01em; margin-bottom: 14px; }
+  .case dl { display: grid; grid-template-columns: 92px 1fr; gap: 8px 16px; font-size: 0.96rem; }
+  .case dt { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--slate); padding-top: 3px; }
+  .case dd { color: var(--ink); }
+  .case a.link { color: var(--signal-deep); font-weight: 600; }
+
+  .dark { background: var(--ink); color: var(--paper); }
+  .dark .eyebrow { color: var(--signal); }
+  .dark .head p { color: var(--slate-light); }
+  .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-dark); border: 1px solid var(--line-dark); border-radius: 18px; overflow: hidden; }
+  .card { background: var(--ink); padding: 32px 28px 34px; }
+  .card:hover { background: var(--ink-soft); }
+  .card .kind { font-family: var(--mono); font-size: 0.72rem; color: var(--signal); letter-spacing: 0.1em; text-transform: uppercase; }
+  .card h3 { font-family: var(--display); font-weight: 600; font-size: 1.18rem; margin: 14px 0 10px; }
+  .card p { color: var(--slate-light); font-size: 0.93rem; }
+  .card a.go { display: inline-block; margin-top: 16px; font-family: var(--mono); font-size: 0.82rem; color: var(--signal); }
+  .card a.go:hover { text-decoration: underline; }
+
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+  .list { list-style: none; border-top: 1px solid var(--line); }
+  .list li { padding: 18px 0; border-bottom: 1px solid var(--line); }
+  .list li strong { font-family: var(--display); font-weight: 600; font-size: 1.04rem; display: block; }
+  .list li span { color: var(--slate); font-size: 0.94rem; }
+  .list li .yr { font-family: var(--mono); font-size: 0.78rem; color: var(--signal-deep); }
+  .tint { background: var(--paper-dim); }
+  .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+  .badge { font-family: var(--mono); font-size: 0.82rem; padding: 9px 16px; border-radius: 999px; background: var(--paper); border: 1px solid var(--line); }
+
+  .contact { text-align: center; }
+  .contact h2 { font-family: var(--display); font-weight: 600; font-size: clamp(2rem, 4.4vw, 3.2rem); letter-spacing: -0.03em; line-height: 1.06; max-width: 20ch; margin: 18px auto 0; }
+  .contact p { color: var(--slate-light); font-size: 1.08rem; margin: 20px auto 0; max-width: 50ch; }
+  .contact .actions { justify-content: center; }
+  .contact .btn-sig { background: var(--signal); color: var(--ink); }
+  .contact .btn-line { border-color: var(--line-dark); color: var(--paper); }
+  footer { background: var(--ink); color: var(--slate); border-top: 1px solid var(--line-dark); padding: 28px 0; font-family: var(--mono); font-size: 0.78rem; }
+  footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  footer a:hover { color: var(--signal); }
+
+  @media (max-width: 860px) {
+    .nav-links a:not(.pill) { display: none; }
+    .stats { grid-template-columns: 1fr 1fr; }
+    .case { grid-template-columns: 1fr; gap: 14px; padding: 32px 26px; }
+    .grid3 { grid-template-columns: 1fr; }
+    .cols { grid-template-columns: 1fr; gap: 40px; }
+  }
+  @media (max-width: 520px) {
+    .wrap, .nav-inner { padding-left: 22px; padding-right: 22px; }
+    .case dl { grid-template-columns: 1fr; gap: 2px; }
+    .case dd { margin-bottom: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#top">Yuli Smith<small>LM · CPM · IBCLC</small></a>
+    <nav class="nav-links">
+      <a href="#work">Case studies</a>
+      <a href="#built">Built</a>
+      <a href="#experience">Experience</a>
+      <a class="pill" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow">Midwife · AI builder · Policy strategist</span>
+      <h1>I turn clinical know-how into <span class="grad">tools, data, and law.</span></h1>
+      <p class="lede">I'm Yuli Smith (they/she), a licensed midwife and lactation consultant in Temecula, California, and the founder of Dataoma. I build AI workflows, websites, and data analyses for health organizations and small businesses, and I've taken a midwifery bill from concept to signature. I'm finishing an M.S. in Applied Artificial Intelligence at Eastern University.</p>
+      <div class="actions">
+        <a class="btn btn-dark" href="#work">See the work &rarr;</a>
+        <a class="btn btn-line" href="mailto:yulirsmith@gmail.com?subject=Resume%20request">Request my resume</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">Signed</div><div class="lbl">SB 1271, passed unanimously</div></div>
+        <div class="stat"><div class="num">$96K+</div><div class="lbl">in grants won with AI-assisted writing</div></div>
+        <div class="stat"><div class="num">40h &rarr; 2h</div><div class="lbl">reporting time after AI workflows</div></div>
+        <div class="stat"><div class="num">20,000+</div><div class="lbl">constituent emails from one campaign</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" style="padding-top:40px;">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Case studies</span>
+        <h2>Problems I've solved, and what changed.</h2>
+      </div>
+      <div class="cases">
+
+        <article class="case">
+          <div><span class="tag">AI workflow</span><div class="metric">40h &rarr; 2h</div></div>
+          <div>
+            <h3>Funder reporting on autopilot</h3>
+            <dl>
+              <dt>Problem</dt><dd>A federal Healthy Start consortium ran on hand-written meeting notes, partner emails, and bimonthly reports to its project officer, mostly done on nights and weekends.</dd>
+              <dt>Built</dt><dd>Three custom AI tools: one turns a meeting transcript and attendance file into polished notes, a branded partner email, and a three-sentence federal summary in one pass; one triages a week of calendar events into reportable activities; one writes report-ready activity summaries.</dd>
+              <dt>Result</dt><dd>Reporting that took about 40 hours now takes about 2, with every output reviewed by a human before it goes out.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div><span class="tag">Grants</span><div class="metric">$96K+</div></div>
+          <div>
+            <h3>A grant process that pays for itself</h3>
+            <dl>
+              <dt>Problem</dt><dd>A small perinatal health nonprofit needed funding with no grant staff.</dd>
+              <dt>Built</dt><dd>An AI-assisted grant development process, including custom grant-writer and opportunity-intake tools tested against real federal and state funding notices.</dd>
+              <dt>Result</dt><dd>A $71,000 award, a $25,000 grant to launch a perinatal community health worker advisory board, a grant to pilot a food prescription program across California, and mini-grants that funded community pop-up clinics.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div><span class="tag">Legislation</span><div class="metric">Signed into law</div></div>
+          <div>
+            <h3>SB 1271 (Reyes): midwifery workforce data</h3>
+            <dl>
+              <dt>Problem</dt><dd>California had no data on how many licensed midwives can take on students, so no one could plan for the midwifery workforce.</dd>
+              <dt>Built</dt><dd>As primary lead through the Women's Foundation California Sol&iacute;s Policy Institute: a preceptor survey, legislative testimony, coalition outreach, and social media copy banks for every possible outcome.</dd>
+              <dt>Result</dt><dd>The bill passed every committee and floor vote unanimously and was signed in 2026. It now requires the Medical Board to collect preceptor availability at license renewal and share it quarterly with the state's health workforce agency. Implementation is funded.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div><span class="tag">Data &amp; mapping</span><div class="metric">Statewide</div></div>
+          <div>
+            <h3>Mapping where birth care disappears</h3>
+            <dl>
+              <dt>Problem</dt><dd>Birth center and maternity ward closures were happening one county at a time, with no single picture of the gaps.</dd>
+              <dt>Built</dt><dd>A geospatial analysis of closures across California, layered with where licensed midwives practice, plus a statewide licensed midwife workforce survey focused on diversifying the profession.</dd>
+              <dt>Result</dt><dd>Evidence used in legislative analysis and testimony, and a foundation for directing resources to the places losing care.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div><span class="tag">Standards &amp; toolkits</span><div class="metric">Biweekly</div></div>
+          <div>
+            <h3>Baby-Friendly Shelter Initiative</h3>
+            <dl>
+              <dt>Problem</dt><dd>Shelters, motels, and transitional housing had no standard for keeping newborns and postpartum parents safe.</dd>
+              <dt>Built</dt><dd>An assessment and site-visit checklist modeled on the Baby-Friendly hospital designation, covering safe sleep, lactation support, and family unity, refined through several reviewer rounds.</dd>
+              <dt>Result</dt><dd>A standing partner workgroup that meets every other week to put the standard into practice.</dd>
+            </dl>
+          </div>
+        </article>
+
+        <article class="case">
+          <div><span class="tag">Advocacy</span><div class="metric">20,000+</div></div>
+          <div>
+            <h3>A regional digital advocacy campaign</h3>
+            <dl>
+              <dt>Problem</dt><dd>A regional Healthy Start consortium needed policymakers to hear from the families it serves.</dd>
+              <dt>Built</dt><dd>A digital campaign with ready-to-send messages, content calendars, fact sheets, and rapid-response communications across partner organizations.</dd>
+              <dt>Result</dt><dd>More than 20,000 constituent emails to policymakers.</dd>
+            </dl>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="dark" id="built">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Built &amp; shipped</span>
+        <h2>Live sites and working tools.</h2>
+        <p>Designed, written, and deployed by me, mostly on GitHub Pages with custom domains.</p>
+      </div>
+      <div class="grid3">
+        <div class="card"><span class="kind">Website</span><h3>Around-Birth Collective</h3><p>Nonprofit site with program pages and online applications, including the Perinatal Health Leadership Academy intake.</p><a class="go" href="https://aroundbirthcollective.org" target="_blank" rel="noopener">aroundbirthcollective.org &rarr;</a></div>
+        <div class="card"><span class="kind">Website</span><h3>Colina Marketing Group</h3><p>Agency site for a local marketing group, including its monthly family mailer for Temecula households.</p><a class="go" href="https://colinamarketinggroup.com" target="_blank" rel="noopener">colinamarketinggroup.com &rarr;</a></div>
+        <div class="card"><span class="kind">Website</span><h3>The Rest Year</h3><p>Landing page for my overnight postpartum doula practice.</p><a class="go" href="https://therestyear.co" target="_blank" rel="noopener">therestyear.co &rarr;</a></div>
+        <div class="card"><span class="kind">Website</span><h3>Dataoma</h3><p>Site for my AI and data consultancy, with an animated hero and a working contact form.</p><a class="go" href="../">da-tao-ma.co &rarr;</a></div>
+        <div class="card"><span class="kind">App</span><h3>RecallWatch</h3><p>A browser app for tracking product recalls, with a plan for a mobile release.</p></div>
+        <div class="card"><span class="kind">Add-on</span><h3>Belly Sign</h3><p>A Google Apps Script e-signature add-on for collecting client signatures inside Google Workspace.</p></div>
+      </div>
+      <p style="margin-top:28px; font-family:var(--mono); font-size:0.8rem; color:var(--slate-light);">Code: <a href="https://github.com/yulirsmith-cryptic" target="_blank" rel="noopener" style="color:var(--signal);">github.com/yulirsmith-cryptic</a></p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <div class="cols">
+        <div>
+          <div class="head" style="margin-bottom:28px;"><span class="eyebrow">Experience</span><h2>Where I've done the work.</h2></div>
+          <ul class="list">
+            <li><span class="yr">2026 &ndash; present</span><strong>Program Director, Midwifery Policy 2026 Cohort</strong><span>Perinatal Health Leadership Academy, Around-Birth Collective</span></li>
+            <li><span class="yr">2023 &ndash; present</span><strong>Health Programs &amp; Policy Technical Advisor</strong><span>Around-Birth Collective (previously Co-Executive Director)</span></li>
+            <li><span class="yr">Founder</span><strong>Dataoma</strong><span>AI, analytics, and web builds for mission-driven organizations</span></li>
+            <li><span class="yr">Fellow</span><strong>Reproductive Health, Rights &amp; Justice Fellow</strong><span>Women's Foundation California, Sol&iacute;s Policy Institute</span></li>
+            <li><span class="yr">2023 &ndash; 2026</span><strong>Consortium Manager &amp; ECM Clinical Supervisor</strong><span>Healthy Start San Diego&ndash;Riverside, Global Communities</span></li>
+            <li><span class="yr">2022 &ndash; 2024</span><strong>Online Learning Coordinator &amp; Instructor</strong><span>National College of Midwifery</span></li>
+            <li><span class="yr">2021 &ndash; present</span><strong>Licensed Midwife &amp; IBCLC</strong><span>Inland Empire Midwifery, Temecula</span></li>
+          </ul>
+        </div>
+        <div>
+          <div class="head" style="margin-bottom:28px;"><span class="eyebrow">In development</span><h2>What I'm building next.</h2></div>
+          <ul class="list">
+            <li><strong>Safe Perinatal AI Act</strong><span>A 2027 California bill concept requiring AI tools that give pregnancy and newborn guidance to escalate urgent warning signs to emergency care or a human clinician, including midwives.</span></li>
+            <li><strong>Midwifery Policy Collective: California</strong><span>A statewide collective of midwives working on SB 1271 implementation and Medi-Cal credentialing for midwives.</span></li>
+            <li><strong>Licensed midwife &amp; IBCLC recognition in Healthy Start</strong><span>A white paper with 110+ endorsers.</span></li>
+          </ul>
+          <div class="head" style="margin:44px 0 0;"><span class="eyebrow">Education &amp; credentials</span></div>
+          <ul class="list" style="margin-top:18px;">
+            <li><strong>M.S. Applied Artificial Intelligence</strong><span>Eastern University, expected 2027</span></li>
+            <li><strong>A.S. Midwifery</strong><span>National College of Midwifery, 2021</span></li>
+            <li><strong>B.A. Anthropology, cum laude</strong><span>University of California, Los Angeles</span></li>
+          </ul>
+          <div class="badges"><span class="badge">Licensed Midwife (CA)</span><span class="badge">CPM</span><span class="badge">IBCLC</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tint">
+    <div class="wrap">
+      <div class="head" style="margin-bottom:24px;"><span class="eyebrow">Teaching &amp; media</span><h2>I explain things for a living.</h2>
+        <p>Speaker at the 2026 First 5 California Summit. Former secondary history teacher and online midwifery instructor. I make educational video on pregnancy, birth, and postpartum care.</p></div>
+      <div class="actions" style="margin-top:0;">
+        <a class="btn btn-dark" href="https://www.youtube.com/@yulismith" target="_blank" rel="noopener">YouTube &rarr;</a>
+        <a class="btn btn-line" href="https://www.instagram.com/temecula_midwife" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark contact" id="contact">
+    <div class="wrap">
+      <span class="eyebrow">Contact</span>
+      <h2>Have a problem that needs a clinician and a builder?</h2>
+      <p>I work with health organizations, small businesses, funders, and policy teams. Email me and I'll reply within two business days.</p>
+      <div class="actions">
+        <a class="btn btn-sig" href="mailto:yulirsmith@gmail.com">yulirsmith@gmail.com &rarr;</a>
+        <a class="btn btn-line" href="../#contact">Start a Dataoma project</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Yuli Smith</span>
+    <a href="../">A Dataoma page &middot; da-tao-ma.co</a>
+  </div>
+</footer>
+
+</body>
+</html>
